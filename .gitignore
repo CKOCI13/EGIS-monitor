@@ -1,0 +1,12 @@
+# Created by the monitor while it runs
+totals.json
+totals-sim.json
+*.tmp
+# Made by make-usb-installer.sh
+venus-data-*.tar.gz
+# Python / editors
+__pycache__/
+*.pyc
+.vscode/
+.DS_Store
+Thumbs.db
