@@ -1,6 +1,6 @@
 # EGIS monitor
 
-Watch the Egis battery relay in an LTV (or any van) on a Victron Cerbo GX: when it connects the chassis batteries to the rear busbar, when it isolates them, and how often it switches.
+Watch the Egis battery relay in an LVT (or any van) on a Victron Cerbo GX: when it connects the chassis batteries to the rear busbar, when it isolates them, and how often it switches.
 
 > **Status: v0.1.0, not yet tested on real hardware.** The logic is tested; the Cerbo side needs a first run. See "Check it" below.
 
@@ -16,7 +16,7 @@ Watch the Egis battery relay in an LTV (or any van) on a Victron Cerbo GX: when 
 
 ## Why
 
-In the LTV, the Egis relay sits between the two chassis AGM batteries and the rear busbar. Its DIP switches decide when it connects and isolates (for example, isolating at 12.5 V). Whether the van's 12 V loads run from the chassis batteries or from the Lithionics through the Nomadic D1 depends on it. Until now there was no way to see what it was doing.
+In the LVT, the Egis relay sits between the two chassis AGM batteries and the rear busbar. Its DIP switches decide when it connects and isolates (for example, isolating at 12.5 V). Whether the van's 12 V loads run from the chassis batteries or from the Lithionics through the Nomadic D1 depends on it. Until now there was no way to see what it was doing.
 
 ## Parts
 

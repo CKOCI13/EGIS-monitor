@@ -33,7 +33,7 @@ Without the diode, a floating yellow wire also works. But any 12 V on it would r
 ## Before connecting
 
 1. With the Cerbo **not** connected, measure the yellow wire to ground with the relay closed (should be about 0 V) and open (floating or up to 12 V).
-2. Check that the Cerbo and the Egis share the same ground. In the LTV both go to chassis ground.
+2. Check that the Cerbo and the Egis share the same ground. In the LVT both go to chassis ground.
 3. Keep the wire short or twisted with its ground. The Cerbo inputs use a weak pull-up and can pick up noise on long runs.
 
 ## Not covered (yet)
